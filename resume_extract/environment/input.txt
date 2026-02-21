@@ -1,0 +1,9 @@
+Geoffrey Robinson
+Full Stack Developer
+Loves Travelling and Photography
+
+Experience:
+- Google (Jan 2022 - Jan 2024): Worked on Cloud Infrastructure using Go, Python, and Rust.
+- Meta (Jan 2020 - Dec 2021): Developed React components and Node.js APIs.
+
+Skills: Python, React, Docker, Go, Node.js
